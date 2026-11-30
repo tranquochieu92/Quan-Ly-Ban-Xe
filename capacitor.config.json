@@ -1,0 +1,11 @@
+{
+  "appId": "com.salonxecu.pro",
+  "appName": "Salon Xe Cũ Pro",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
